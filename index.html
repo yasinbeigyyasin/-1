@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PolyMind</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- decorative background waves -->
+  <svg class="waves waves-left" viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="waveGradLeft" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6a5cff" stop-opacity="0.25"/>
+        <stop offset="100%" stop-color="#6a5cff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#waveGradLeft)" stroke-width="1.2">
+      <path d="M-20,520 C120,460 200,540 340,500 C480,460 560,520 700,480 C840,440 940,520 1060,480" />
+      <path d="M-20,560 C120,500 200,580 340,540 C480,500 560,560 700,520 C840,480 940,560 1060,520" />
+      <path d="M-20,600 C120,540 200,620 340,580 C480,540 560,600 700,560 C840,520 940,600 1060,560" />
+      <path d="M-20,640 C120,580 200,660 340,620 C480,580 560,640 700,600 C840,560 940,640 1060,600" />
+      <path d="M-20,680 C120,620 200,700 340,660 C480,620 560,680 700,640 C840,600 940,680 1060,640" />
+    </g>
+  </svg>
+
+  <svg class="waves waves-right" viewBox="0 0 800 600" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="waveGradRight" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6a5cff" stop-opacity="0.25"/>
+        <stop offset="100%" stop-color="#6a5cff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#waveGradRight)" stroke-width="1.2">
+      <path d="M-60,420 C80,360 160,440 300,400 C440,360 520,420 660,380 C800,340 900,420 1020,380" />
+      <path d="M-60,460 C80,400 160,480 300,440 C440,400 520,460 660,420 C800,380 900,460 1020,420" />
+      <path d="M-60,500 C80,440 160,520 300,480 C440,440 520,500 660,460 C800,420 900,500 1020,460" />
+      <path d="M-60,540 C80,480 160,560 300,520 C440,480 520,540 660,500 C800,460 900,540 1020,500" />
+    </g>
+  </svg>
+
+  <!-- top nav -->
+  <header class="nav">
+    <div class="brand">PolyMind</div>
+    <div class="nav-actions">
+      <!-- theme toggle -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="toggle theme">
+        <!-- sun -->
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.76 4.84l-1.8-1.79-1.41 1.41 1.79 1.8 1.42-1.42zm10.48 14.32l1.79 1.8 1.41-1.41-1.8-1.79-1.4 1.4zM12 4V1h-0v3h0zm0 19v-3h0v3h0zM4 12H1v0h3v0zm19 0h-3v0h3v0zM6.76 19.16l-1.42 1.42-1.79-1.8 1.41-1.41 1.8 1.79zM19.16 6.76l1.42-1.42 1.79 1.8-1.41 1.41-1.8-1.79zM12 7a5 5 0 100 10 5 5 0 000-10z" fill="currentColor"/>
+        </svg>
+        <!-- moon -->
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="currentColor"/>
+        </svg>
+      </button>
+      <a href="#" class="link">sign in</a>
+      <a href="#" class="cta">get started</a>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <main class="hero">
+    <h1 class="title">
+  PolyMind
+  <span class="sparkle">
+    <img id="badge" src="badge-dark.png"
+         data-dark="badge-dark.png"
+         data-light="badge-light.png"
+         alt=""/>
+  </span>
+</h1>
+    <!-- chat card (glass) -->
+    <section class="chat-card">
+      <span class="placeholder">chat with the team</span>
+
+      <!-- chip selector + drop-up menu -->
+      <div class="chip-select" id="mode">
+        <button class="chip" id="mode-btn" aria-haspopup="true" aria-expanded="false" aria-controls="mode-menu">
+          <span id="mode-label">Prism</span>
+        </button>
+        <ul class="chip-menu" id="mode-menu" role="menu" aria-hidden="true">
+          <li role="menuitem" data-value="Prism">Prism</li>
+          <li role="menuitem" data-value="IronCore">IronCore</li>
+          <li role="menuitem" data-value="Cipher">Cipher</li>
+          <li role="menuitem" data-value="Captain">Captain</li>
+        </ul>
+      </div>
+
+      <button class="send" aria-label="send">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 3l-1.5 1.5L17 11H4v2h13l-6.5 6.5L12 21l9-9-9-9z" fill="#ffffff"/>
+        </svg>
+      </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
